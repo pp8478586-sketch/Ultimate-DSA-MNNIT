@@ -1,112 +1,92 @@
 class DisjointSet{
-   
 public:
-    vector<int>rank,parent,size;
-    // constructor for this class 
+    int findUparent(int u,vector<int>&parent){
+        if(u==parent[u])return u;
+        return parent[u]=findUparent(parent[u],parent);
+    }
+
+    vector<int>parent;
+    vector<int>size;
     DisjointSet(int n){
-        rank.resize(n+1,0);
-        size.resize(n+1,1);
-        parent.resize(n+1);
-        for(int i=0;i<=n;i++){
+        parent.resize(n);
+        size.resize(n);
+        for(int i=0;i<n;i++){
             parent[i]=i;
+            size[i]=1;
         }
     }
-    // find the element 
-    int findUPar(int node){
-        if(node==parent[node])
-            return node;
-        return parent[node]=findUPar(parent[node]);
-    }
-    // union by rank;
-    void unionByRank(int u,int v){
-        int ulp_u=findUPar(u);
-        int ulp_v=findUPar(v);
-        if(ulp_u==ulp_v)return;
-        if(rank[ulp_u]<rank[ulp_v]){
-            parent[ulp_u]=ulp_v;
-        }
-        else if(rank[ulp_u]>rank[ulp_v]){
-            parent[ulp_v]=ulp_u;
-        }
-        else {
-            parent[ulp_u]=ulp_v;
-            rank[ulp_v]++;
-        }
-    }
-      // find the union by size
     void unionBySize(int u,int v){
-        int ulp_u=findUPar(u);
-        int ulp_v=findUPar(v);
-        if(ulp_u==ulp_v)return ;
-        if(size[ulp_u]<size[ulp_v]){
-            parent[ulp_u]=ulp_v;
-            size[ulp_v]+=size[ulp_u];
+        int u_parent=findUparent(u,parent);
+        int v_parent=findUparent(v,parent);
+        if(u_parent==v_parent)return;
+        if(size[u_parent]<size[v_parent]){
+            parent[u_parent]=v_parent;
+            size[v_parent]=size[v_parent]+size[u_parent];
         }
         else {
-            parent[ulp_v]=ulp_u;
-            size[ulp_u]+=size[ulp_v];
+            parent[v_parent]=u_parent;
+            size[u_parent]=size[v_parent]+size[u_parent];
         }
-     
+
     }
+    
 
 };
-
-class Solution{
+class Solution {
 public:
-    int largestIsland(vector<vector<int>>&grid){
+    int largestIsland(vector<vector<int>>& grid) {
         int n=grid.size();
-        int m=grid[0].size();
-        DisjointSet ds(n*m);
-        int dr[]={1,0,-1,0};
-        int dc[]={0,1,0,-1};
+        int m=n*n;
+        DisjointSet ds(m);
+        int delRow[]={-1,0};
+        int delCol[]={0,-1};
+        bool found=false;
+        int ans=INT_MIN;
         for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                int row=i;
-                int col=j;
-                if(grid[row][col]==1){
-                    int node=row*m+col;
-                    for(int k=0;k<=1;k++){
-                        int nr=row+dr[k];
-                        int nc=col+dc[k];
-                       
-                        if(nr>=0&&nr<n&&nc>=0&&nc<m&&grid[nr][nc]==1){
-                            int adjNode=nr*m+nc;
-                            ds.unionBySize(node,adjNode);
-                        }
-                    }
-                }
-            }
-        }
-        int ans=0;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
+            for(int j=0;j<n;j++){
                 if(grid[i][j]==0){
-                    int row=i;
-                    int col=j;
-                    set<int>st;
-                    int sz=1;
-                    for(int k=0;k<4;k++){
-                        int nr=row+dr[k];
-                        int nc=col+dc[k];
-                        if(nr>=0&&nr<n&&nc>=0&&nc<m&&grid[nr][nc]==1){
-                            int adjNode=nr*m+nc;
-                            int ultP=ds.findUPar(adjNode);
-                            
-                            if(st.find(ultP)==st.end()){
-                                sz+=ds.size[ultP];
-                                st.insert(ultP);
-                            }
-
+                    found=true;
+                }
+                if(grid[i][j]==1){
+                    for(int k=0;k<2;k++){
+                        int newRow=i+delRow[k];
+                        int newCol=j+delCol[k];
+                        if(newRow<n&&newCol<n&&newRow>=0&&newCol>=0&&
+                        grid[newRow][newCol]==1){
+                            ds.unionBySize(i*n+j,newRow*n+newCol);
                         }
                     }
-                    ans=max(ans,sz);
                 }
-                
-                
             }
         }
-        if(ans==0)return n*m;
-        else return ans;
-    }
+        if(found==false){
+            return n*n;
+        }
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                int delRow[]={-1,0,1,0};
+                int delCol[]={0,-1,0,1};
+                set<int>st;
+                if(grid[i][j]==0){
+                    for(int k=0;k<4;k++){
+                        int newRow=i+delRow[k];
+                        int newCol=j+delCol[k];
+                        if(newRow>=0&&newRow<n&&newCol>=0&&newCol<n&&grid[newRow][newCol]==1){
+                            st.insert(ds.findUparent(newRow*n+newCol,ds.parent));
+                        }
+                    }
+                    int totalsize=1;
+                    for(auto it:st){
+                    
+                        totalsize+=ds.size[it];
+                    }  
+                    ans=max(ans,totalsize); 
 
+                }
+
+            }
+        }
+        return ans;
+        
+    }
 };
