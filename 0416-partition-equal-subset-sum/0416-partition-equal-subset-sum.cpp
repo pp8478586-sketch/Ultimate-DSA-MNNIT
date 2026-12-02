@@ -8,21 +8,23 @@ public:
         }
         if(total%2!=0)return false;
         int k=total/2;
-        vector<int>prev(total+1,0);
-        vector<int>curr(total+1,0);
-        prev[0]=curr[0]=true;
+        // tabulation solution for the problem 
+        vector<vector<bool>>dp(n,vector<bool>(k+1,false));
+        for(int i=0;i<n;i++){
+            dp[i][0]=true;
+        }
+        if(nums[0]<k)dp[0][nums[0]]=true;
         for(int ind=1;ind<n;ind++){
             for(int target=1;target<=k;target++){
-                bool notTake=prev[target];
+                bool notTake=dp[ind-1][target];
                 bool take=false;
-                if(nums[ind]<=target){
-                    take=prev[target-nums[ind]];
+                if(target>=nums[ind]){
+                    take=dp[ind-1][target-nums[ind]];
                 }
-                curr[target]=take||notTake;
+                dp[ind][target]=take|notTake;
             }
-            prev=curr;
         }
-        return prev[k];
+        return dp[n-1][k];
 
     }
 };
