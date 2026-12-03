@@ -664,6 +664,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0583-delete-operation-for-two-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0721-accounts-merge](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0721-accounts-merge/) | Medium |
+| [1092-shortest-common-supersequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -768,6 +769,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0907-sum-of-subarray-minimums](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1049-last-stone-weight-ii/) | Medium |
+| [1092-shortest-common-supersequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -1009,5 +1011,6 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0583-delete-operation-for-two-strings/) | Medium |
+| [1092-shortest-common-supersequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
