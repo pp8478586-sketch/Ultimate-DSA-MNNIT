@@ -246,6 +246,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0876-middle-of-the-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -679,6 +680,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
