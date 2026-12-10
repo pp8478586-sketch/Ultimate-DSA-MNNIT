@@ -681,6 +681,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -791,6 +792,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
