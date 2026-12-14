@@ -11,6 +11,7 @@ public:
             int end=n-1;
             while(begin<end){
                 int total=el+nums[begin]+nums[end];
+                if(total==target)return total;
                 if(abs(total-target)<diff){
                     diff=abs(total-target);
                     ans=total;
