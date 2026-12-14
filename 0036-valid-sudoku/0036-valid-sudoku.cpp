@@ -11,9 +11,7 @@ public:
                 else val=board[i][j]-'0';
                 int r=i/3;
                 int c=j/3;
-                if(row[i][val]==true)return false;
-                if(col[j][val]==true)return false;
-                if(block[r][c][val]==true)return false;
+                if(row[i][val]||col[j][val]||block[r][c][val])return false;
                 row[i][val]=true;
                 col[j][val]=true;
                 block[r][c][val]=true;
