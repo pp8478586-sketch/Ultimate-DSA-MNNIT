@@ -236,6 +236,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0027-remove-element/) | Easy |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0031-next-permutation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0061-rotate-list/) | Medium |
@@ -672,6 +673,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0017-letter-combinations-of-a-phone-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0022-generate-parentheses/) | Medium |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
@@ -1061,4 +1063,20 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Boyer–Moore String-Search Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
