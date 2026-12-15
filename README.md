@@ -163,6 +163,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -300,6 +301,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1020-number-of-enclaves](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1020-number-of-enclaves/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -336,6 +338,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1091-shortest-path-in-binary-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -378,6 +381,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1463-cherry-pickup-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
