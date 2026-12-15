@@ -9,22 +9,32 @@ public:
         for(int i=0;i<length;i++){
             mp[words[i]]++;
         }
-        for(int i=0;i+n*length<=m;i++){
-            string temp=s.substr(i,n);
-            int t=i;
-            if(mp.find(temp)!=mp.end()){
-                unordered_map<string,int>copy=mp;
-                bool take=true;
-                for(int k=0;k<length;k++){
-                    string newWord=s.substr(t,n);
-                    if(copy.find(newWord)==copy.end()||--copy[newWord]<0){
-                        take=false;
-                        break;
-                    } 
-                    t+=n;  
+        for(int off=0;off<n;off++){
+            unordered_map<string,int>copy;
+            int start=off;
+            int count=0;
+            for(int t=off;t+n<=m;t+=n){
+                string newWord=s.substr(t,n);
+                if(mp.find(newWord)==mp.end()){
+                    copy.clear();
+                    count=0;
+                    start=t+n;
+                    continue;
                 }
-                if(take){
-                    ans.push_back(i);
+                copy[newWord]++;
+                count++;
+                while(copy[newWord]>mp[newWord]){
+                    string temp=s.substr(start,n);
+                    start+=n;
+                    count--;
+                    copy[temp]--;
+                }
+                if(count==length){
+                    ans.push_back(start);
+                    string temp=s.substr(start,n);
+                    copy[temp]--;
+                    start+=n;
+                    count--;
                 }
             }
         }
