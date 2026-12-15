@@ -222,6 +222,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0009-palindrome-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0012-integer-to-roman/) | Medium |
 | [0029-divide-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0029-divide-two-integers/) | Medium |
+| [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0048-rotate-image](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0062-unique-paths/) | Medium |
@@ -689,6 +690,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0038-count-and-say](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0038-count-and-say/) | Medium |
+| [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
@@ -866,6 +868,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0054-spiral-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0735-asteroid-collision/) | Medium |
