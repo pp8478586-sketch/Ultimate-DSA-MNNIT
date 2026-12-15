@@ -1,27 +1,19 @@
 class Solution {
-    void helper(int i,vector<int>&nums,vector<bool>&used,vector<int>&temp,vector<vector<int>>&ans){
-        if(temp.size()==nums.size()){
-            ans.push_back(temp);
-            return;
+    void helper(vector<int>nums,int i,vector<vector<int>>&ans){
+        if(i==nums.size()){
+            ans.push_back(nums);return;
         }
-        for(int k=0;k<nums.size();k++){
-            if(used[k]){
-                continue;
-            }
-            temp.push_back(nums[k]);
-            used[k]=true;
-            helper(k,nums,used,temp,ans);
-            used[k]=false;
-            temp.pop_back();
+        for(int k=i;k<nums.size();k++){
+            swap(nums[i],nums[k]);
+            helper(nums,i+1,ans);
+            swap(nums[i],nums[k]);
         }
     }
 public:
     vector<vector<int>> permute(vector<int>& nums) {
-        int max_val=*max_element(nums.begin(),nums.end());
-        vector<bool>used(nums.size(),false);
+       
         vector<vector<int>>ans;
-        vector<int>temp;
-        helper(0,nums,used,temp,ans);
+        helper(nums,0,ans);
         return ans;
     }
 };
