@@ -218,6 +218,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0007-reverse-integer](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0012-integer-to-roman/) | Medium |
+| [0029-divide-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0062-unique-paths/) | Medium |
@@ -865,6 +866,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0136-single-number/) | Easy |
