@@ -694,6 +694,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0038-count-and-say](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0038-count-and-say/) | Medium |
 | [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
+| [0058-length-of-last-word](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0079-word-search/) | Medium |
