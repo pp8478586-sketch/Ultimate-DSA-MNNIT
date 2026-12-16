@@ -511,6 +511,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0020-valid-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0042-trapping-rain-water/) | Hard |
+| [0071-simplify-path](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0071-simplify-path/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0085-maximal-rectangle/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
@@ -706,6 +707,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
+| [0071-simplify-path](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0071-simplify-path/) | Medium |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0079-word-search/) | Medium |
