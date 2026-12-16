@@ -231,6 +231,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0048-rotate-image](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0062-unique-paths/) | Medium |
+| [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
@@ -704,6 +705,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0079-word-search/) | Medium |
@@ -887,6 +889,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0054-spiral-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0735-asteroid-collision](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -894,6 +897,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0029-divide-two-integers/) | Medium |
+| [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0136-single-number/) | Easy |
