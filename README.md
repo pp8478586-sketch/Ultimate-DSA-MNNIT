@@ -72,6 +72,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0046-permutations](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0054-spiral-matrix/) | Medium |
@@ -182,6 +183,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0036-valid-sudoku](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0037-sudoku-solver/) | Hard |
+| [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -591,6 +593,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0016-3sum-closest](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0018-4sum/) | Medium |
 | [0047-permutations-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0047-permutations-ii/) | Medium |
+| [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0088-merge-sorted-array/) | Easy |
@@ -697,6 +700,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0038-count-and-say](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0038-count-and-say/) | Medium |
 | [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
+| [0049-group-anagrams](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
