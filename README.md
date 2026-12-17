@@ -966,6 +966,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0046-permutations](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0052-n-queens-ii/) | Hard |
 | [0077-combinations](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0079-word-search/) | Medium |
@@ -980,6 +981,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0052-n-queens-ii/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
