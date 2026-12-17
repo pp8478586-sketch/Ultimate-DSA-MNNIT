@@ -234,6 +234,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0043-multiply-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0043-multiply-strings/) | Medium |
 | [0048-rotate-image](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0060-permutation-sequence/) | Hard |
 | [0062-unique-paths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0062-unique-paths/) | Medium |
 | [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0070-climbing-stairs/) | Easy |
@@ -553,6 +554,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0025-reverse-nodes-in-k-group](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0044-wildcard-matching](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0044-wildcard-matching/) | Hard |
 | [0050-powx-n](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0060-permutation-sequence/) | Hard |
 | [0206-reverse-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
