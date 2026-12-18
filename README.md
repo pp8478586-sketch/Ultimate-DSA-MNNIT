@@ -437,6 +437,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0086-partition-list/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0141-linked-list-cycle/) | Easy |
@@ -467,6 +468,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0104-maximum-depth-of-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -504,6 +506,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0104-maximum-depth-of-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -582,6 +585,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0023-merge-k-sorted-lists](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0053-maximum-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0148-sort-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0148-sort-list/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -1034,6 +1038,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0096-unique-binary-search-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
