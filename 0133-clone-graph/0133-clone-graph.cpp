@@ -32,7 +32,7 @@ public:
             Node*curr=q.front();
             q.pop();
             Node*newNode=mp[curr->val];
-            vector<Node*>adj=curr->neighbors;
+            vector<Node*>&adj=curr->neighbors;
             for(int i=0;i<adj.size();i++){
                 if(mp.find(adj[i]->val)==mp.end()){
                     Node*nb=new Node(adj[i]->val);
