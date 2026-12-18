@@ -175,6 +175,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [2104-sum-of-subarray-ranges](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Hash Table
@@ -705,6 +706,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -875,6 +877,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -1156,4 +1159,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
