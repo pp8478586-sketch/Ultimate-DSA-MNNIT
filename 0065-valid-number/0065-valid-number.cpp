@@ -23,16 +23,29 @@ class Solution {
 public:
     bool isNumber(string s) {
         if(s=="")return false;
-        
+        bool seenDot=false,seenDigit=false,seenExp=false;
+        bool digitAfterExp=true;
         for(int i=0;i<s.size();i++){
-            
-            if(s[i]=='e'||s[i]=='E'){
-                string pre=s.substr(0,i);
-                string sub=s.substr(i+1);
-                if(!isInteger(sub))return false;
-                return isDecimal(pre)||isInteger(pre);
+            char c=s[i];
+            if(c-'0'>=0&&c-'0'<=9){
+                seenDigit=true;
+                if(seenExp)digitAfterExp=true;
             }
+            else if(c=='-'||c=='+'){
+                if(i!=0&&s[i-1]!='e'&&s[i-1]!='E')return false;
+            }
+            else if(c=='.'){
+                if(seenDot||seenExp)return false;
+                seenDot=true;
+            }
+            else if(c=='e'||c=='E'){
+                if(!seenDigit||seenExp)return false;
+                seenExp=true;
+                digitAfterExp=false;
+            }
+            else return false;
         }
-        return isDecimal(s)||isInteger(s);
+        return seenDigit&&digitAfterExp;
+        
     }
 };
