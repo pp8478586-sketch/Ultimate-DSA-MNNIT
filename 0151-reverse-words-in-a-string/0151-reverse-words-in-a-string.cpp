@@ -2,33 +2,18 @@ class Solution {
 public:
     string reverseWords(string s) {
         int n=s.size();
-        stack<string>st;
-        string temp="";
+        int idx=0;
+        reverse(s.begin(),s.end());
         for(int i=0;i<n;i++){
-            if(s[i]==' '){
-                if(i>0&&s[i-1]!=' '){
-                    st.push(temp);
-                    temp="";
-                }
-            }
-            else{
-                temp.push_back(s[i]);
+            if(s[i]!=' '){
+                if(idx!=0)s[idx++]=' ';
+                int j=i;
+                while(j<n&&s[j]!=' ')s[idx++]=s[j++];
+                reverse(s.begin()+idx-(j-i),s.begin()+idx);
+                i=j;
             }
         }
-        if(temp!=""){
-            st.push(temp);
-        }
-        string ans="";
-        while(!st.empty()){
-            string curr=st.top();
-            st.pop();
-            if(ans==""){
-                ans+=curr;
-            }
-            else{
-                ans=ans+' '+curr;
-            }
-        }
-        return ans;
+        s.resize(idx);
+        return s;
     }
 };
