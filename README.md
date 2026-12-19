@@ -107,6 +107,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0136-single-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0162-find-peak-element/) | Medium |
@@ -246,6 +247,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0070-climbing-stairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0070-climbing-stairs/) | Easy |
 | [0089-gray-code](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
@@ -576,6 +578,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0143-reorder-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0143-reorder-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0225-implement-stack-using-queues/) | Easy |
