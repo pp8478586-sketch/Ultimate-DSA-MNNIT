@@ -28,7 +28,7 @@ public:
             
             if(s[i]=='e'||s[i]=='E'){
                 string pre=s.substr(0,i);
-                string sub=(i+1<s.size())?s.substr(i+1,s.size()-i-1):"";
+                string sub=s.substr(i+1);
                 if(!isInteger(sub))return false;
                 return isDecimal(pre)||isInteger(pre);
             }
