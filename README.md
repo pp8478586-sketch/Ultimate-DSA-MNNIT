@@ -114,6 +114,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0162-find-peak-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0162-find-peak-element/) | Medium |
 | [0164-maximum-gap](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0164-maximum-gap/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0198-house-robber/) | Medium |
@@ -677,6 +678,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0147-insertion-sort-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0147-insertion-sort-list/) | Medium |
 | [0148-sort-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0148-sort-list/) | Medium |
 | [0164-maximum-gap](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0164-maximum-gap/) | Medium |
+| [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
@@ -806,6 +808,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0151-reverse-words-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0165-compare-version-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
+| [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
@@ -872,6 +875,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0134-gas-station](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0135-candy/) | Hard |
+| [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
