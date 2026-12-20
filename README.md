@@ -209,6 +209,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0142-linked-list-cycle-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0146-lru-cache/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0355-design-twitter/) | Medium |
@@ -250,6 +251,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0089-gray-code](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
@@ -800,6 +802,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0165-compare-version-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0165-compare-version-numbers/) | Medium |
+| [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
