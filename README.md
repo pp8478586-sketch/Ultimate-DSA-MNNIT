@@ -212,6 +212,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0146-lru-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0146-lru-cache/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0355-design-twitter/) | Medium |
@@ -746,6 +747,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0003-longest-substring-without-repeating-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -809,6 +811,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0165-compare-version-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
@@ -1009,6 +1012,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0090-subsets-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0137-single-number-ii/) | Medium |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
@@ -1232,6 +1236,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1240,6 +1245,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Li Chao Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1252,4 +1258,12 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0164-maximum-gap/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 <!---LeetCode Topics End-->
