@@ -1,6 +1,6 @@
 class Solution {
     int n;
-    unordered_map<string,int>mp;
+    unordered_set<string>mp;
     unordered_map<int ,vector<string>>memo;
     vector<vector<bool>>dp;
     void helper(const string &s ){
@@ -30,7 +30,7 @@ public:
     vector<string> wordBreak(string s, vector<string>& wordDict) {
         n=s.size();
         for(int i=0;i<wordDict.size();i++){
-            mp[wordDict[i]]++;
+            mp.insert(wordDict[i]);
         }
         dp.assign(n,vector<bool>(n,false));
         helper(s);
