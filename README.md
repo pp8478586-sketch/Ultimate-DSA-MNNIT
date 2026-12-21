@@ -265,6 +265,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0172-factorial-trailing-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
+| [0223-rectangle-area](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0223-rectangle-area/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -1289,6 +1290,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0223-rectangle-area](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0223-rectangle-area/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
