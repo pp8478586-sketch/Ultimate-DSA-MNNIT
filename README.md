@@ -108,6 +108,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0136-single-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -208,6 +209,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0133-clone-graph](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0133-clone-graph/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0146-lru-cache/) | Medium |
@@ -810,6 +812,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0131-palindrome-partitioning](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0165-compare-version-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
@@ -933,6 +936,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0131-palindrome-partitioning](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0198-house-robber/) | Medium |
@@ -983,6 +987,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -1083,6 +1088,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0113-path-sum-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0113-path-sum-ii/) | Medium |
 | [0126-word-ladder-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0126-word-ladder-ii/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0216-combination-sum-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0216-combination-sum-iii/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0494-target-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0494-target-sum/) | Medium |
@@ -1230,6 +1236,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
+| [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 ## Brute-Force Search
 | Problem Name | Difficulty |
 | ------- | ------- |
