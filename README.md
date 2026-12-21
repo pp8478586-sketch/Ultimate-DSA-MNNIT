@@ -126,6 +126,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0213-house-robber-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0216-combination-sum-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0216-combination-sum-iii/) | Medium |
+| [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -431,6 +432,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0085-maximal-rectangle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0200-number-of-islands/) | Medium |
+| [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0542-01-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0733-flood-fill/) | Easy |
@@ -944,6 +946,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0213-house-robber-ii/) | Medium |
+| [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0416-partition-equal-subset-sum/) | Medium |
