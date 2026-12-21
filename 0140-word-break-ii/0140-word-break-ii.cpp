@@ -18,7 +18,7 @@ class Solution {
         for(int k=i;k<s.size();k++){
             if(dp[i][k]){
                 vector<string>temp=wordForm(s,k+1);
-                for(string t:temp){
+                for(string &t:temp){
                     string space=t.empty()?"":" ";
                     ans.push_back(s.substr(i,k-i+1)+space+t);
                 }
