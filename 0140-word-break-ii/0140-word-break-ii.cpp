@@ -1,8 +1,9 @@
 class Solution {
     int n;
     unordered_map<string,int>mp;
+    unordered_map<int ,vector<string>>memo;
     vector<vector<bool>>dp;
-    void helper(string s ){
+    void helper(string &s ){
         for(int i=0;i<n;i++){
             for(int j=i;j<n;j++){
                 string temp=s.substr(i,j-i+1);
@@ -10,8 +11,9 @@ class Solution {
             }
         }
     }
-    vector<string>wordForm(string s,int i){
+    vector<string>wordForm(string &s,int i){
         if(i==s.size())return {""};
+        if(memo.count(i))return memo[i];
         vector<string>ans;
         for(int k=i;k<s.size();k++){
             if(dp[i][k]){
@@ -22,7 +24,7 @@ class Solution {
                 }
             }
         }
-        return ans;
+        return memo[i]=ans;
     }
 public:
     vector<string> wordBreak(string s, vector<string>& wordDict) {
