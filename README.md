@@ -109,6 +109,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0137-single-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -213,6 +214,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0141-linked-list-cycle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0146-lru-cache/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
@@ -256,6 +258,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0070-climbing-stairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0070-climbing-stairs/) | Easy |
 | [0089-gray-code](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0172-factorial-trailing-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0172-factorial-trailing-zeroes/) | Medium |
@@ -1279,4 +1282,16 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
 <!---LeetCode Topics End-->
