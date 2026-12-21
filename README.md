@@ -131,6 +131,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
+| [0274-h-index](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0274-h-index/) | Medium |
 | [0283-move-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0283-move-zeroes/) | Easy |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -697,6 +698,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
+| [0274-h-index](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0274-h-index/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -1311,4 +1313,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0274-h-index](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0274-h-index/) | Medium |
 <!---LeetCode Topics End-->
