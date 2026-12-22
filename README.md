@@ -249,6 +249,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -716,6 +717,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1331-rank-transform-of-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -859,6 +861,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Binary Search
@@ -900,6 +903,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0621-task-scheduler](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0621-task-scheduler/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -921,6 +925,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0860-lemonade-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0860-lemonade-change/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
