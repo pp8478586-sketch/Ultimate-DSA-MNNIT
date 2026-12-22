@@ -139,6 +139,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0283-move-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0283-move-zeroes/) | Easy |
 | [0284-peeking-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0284-peeking-iterator/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0289-game-of-life](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0289-game-of-life/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -452,6 +453,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
 | [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0289-game-of-life](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0289-game-of-life/) | Medium |
 | [0542-01-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -1054,6 +1056,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0059-spiral-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0067-add-binary](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0067-add-binary/) | Medium |
 | [0068-text-justification](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0068-text-justification/) | Hard |
+| [0289-game-of-life](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0289-game-of-life/) | Medium |
 | [0735-asteroid-collision](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
