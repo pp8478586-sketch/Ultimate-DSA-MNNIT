@@ -138,6 +138,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0275-h-index-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0275-h-index-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0283-move-zeroes/) | Easy |
 | [0284-peeking-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0284-peeking-iterator/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -314,6 +315,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0283-move-zeroes/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0455-assign-cookies](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0455-assign-cookies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -652,6 +654,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -885,6 +888,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0222-count-complete-tree-nodes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0275-h-index-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0275-h-index-ii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 | [0540-single-element-in-a-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -1067,6 +1071,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0201-bitwise-and-of-numbers-range](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1318,6 +1323,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0164-maximum-gap/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
