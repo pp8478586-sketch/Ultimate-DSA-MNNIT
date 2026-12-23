@@ -251,6 +251,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
@@ -869,6 +870,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -1009,6 +1011,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
