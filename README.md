@@ -874,6 +874,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0299-bulls-and-cows](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0299-bulls-and-cows/) | Medium |
+| [0306-additive-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0306-additive-number/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0516-longest-palindromic-subsequence/) | Medium |
@@ -1172,6 +1173,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
 | [0216-combination-sum-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0216-combination-sum-iii/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
+| [0306-additive-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0306-additive-number/) | Medium |
 | [0494-target-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0494-target-sum/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
