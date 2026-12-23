@@ -355,6 +355,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0200-number-of-islands](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0210-course-schedule-ii/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
@@ -760,6 +761,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0155-min-stack](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0284-peeking-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0284-peeking-iterator/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
@@ -857,6 +859,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
 | [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
@@ -1307,6 +1310,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0139-word-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0140-word-break-ii/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
 ## Brute-Force Search
 | Problem Name | Difficulty |
