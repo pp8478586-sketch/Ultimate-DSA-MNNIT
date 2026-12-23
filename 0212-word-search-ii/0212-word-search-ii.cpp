@@ -42,11 +42,11 @@ public:
     vector<string> findWords(vector<vector<char>>& board, vector<string>& words) {
         vector<string>ans;
         TrieNode*root=new TrieNode();
-        for(string word:words){
+        for(string &word:words){
             insert(root,word);
         }
-        for(int i=0;i<board.size();i++){
-            for(int j=0;j<board[0].size();j++){
+        for(int i=0;i<board.size()&&root->count>0;i++){
+            for(int j=0;j<board[0].size()&&root->count>0;j++){
                 dfs(ans,board,i,j,root);
             }
         }
