@@ -132,6 +132,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
 | [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
@@ -806,6 +807,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0930-binary-subarrays-with-sum/) | Medium |
