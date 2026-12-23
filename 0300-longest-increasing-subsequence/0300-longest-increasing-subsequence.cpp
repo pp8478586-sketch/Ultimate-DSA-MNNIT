@@ -2,18 +2,24 @@ class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
-        vector<int>dp(n,1);
-        for(int i=n-2;i>=0;i--){
-            for(int j=i+1;j<n;j++){
-                if(nums[j]>nums[i]){
-                    dp[i]=max(dp[i],dp[j]+1);
+        vector<int>tails;
+        for(int x:nums){
+            int low=0;
+            int high=tails.size();
+            while(low<high){
+                int mid=low+(high-low)/2;
+                if(tails[mid]<x){
+                    low=mid+1;
+                }
+                else{
+                    high=mid;
                 }
             }
+            if(low==tails.size())tails.push_back(x);
+            else{
+                tails[low]=x;
+            }
         }
-        int ans=0;
-        for(int i=0;i<n;i++){
-            ans=max(ans,dp[i]);
-        }
-        return ans;
+        return tails.size();
     }
 };
