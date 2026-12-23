@@ -851,6 +851,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
@@ -1119,6 +1120,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1303,15 +1305,18 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Boyer–Moore String-Search Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1334,10 +1339,12 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
