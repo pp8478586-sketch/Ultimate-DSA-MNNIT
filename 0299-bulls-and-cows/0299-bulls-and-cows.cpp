@@ -3,25 +3,21 @@ public:
     string getHint(string secret, string guess) {
         int n=secret.size();
         int bulls=0;
-        unordered_set<int>bullIndex;
+        int cows=0;
+        int count[10]={};
         for(int i=0;i<n;i++){
             if(secret[i]==guess[i]){
                 bulls++;
-                bullIndex.insert(i);
             }
-        }
-        unordered_map<int,int>freq;
-        for(int i=0;i<n;i++){
-            if(!bullIndex.count(i))freq[guess[i]-'0']++;
-        }
-        int cows=0;
-        for(int i=0;i<n;i++){
-            if(!bullIndex.count(i)&&freq[secret[i]-'0']>0){
-                cows++;
-                freq[secret[i]-'0']--;
+            else{
+                int s=secret[i]-'0';
+                int g=guess[i]-'0';
+                if(count[s]<0)cows++; // guess has earlier s
+                if(count[g]>0)cows++; // secret has earlier g;
+                count[s]++;
+                count[g]--;
             }
         }
         return to_string(bulls)+"A"+to_string(cows)+"B";
-
     }
 };
