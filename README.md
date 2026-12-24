@@ -286,6 +286,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
 | [0223-rectangle-area](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0223-rectangle-area/) | Medium |
 | [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
+| [0231-power-of-two](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
@@ -662,6 +663,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0143-reorder-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
+| [0231-power-of-two](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
@@ -1111,6 +1113,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0201-bitwise-and-of-numbers-range](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0231-power-of-two](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0231-power-of-two/) | Easy |
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Bubble Sort
