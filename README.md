@@ -130,6 +130,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0216-combination-sum-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0216-combination-sum-iii/) | Medium |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
+| [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -724,6 +725,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
+| [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0274-h-index](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0274-h-index/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
@@ -798,6 +800,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0076-minimum-window-substring](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0076-minimum-window-substring/) | Hard |
 | [0187-repeated-dna-sequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -1133,6 +1136,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
+| [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
@@ -1231,6 +1235,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0164-maximum-gap/) | Medium |
+| [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
