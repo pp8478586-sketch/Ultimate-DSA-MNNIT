@@ -132,6 +132,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
 | [0220-contains-duplicate-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
+| [0228-summary-ranges](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0228-summary-ranges/) | Easy |
 | [0229-majority-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0229-majority-element-ii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0239-sliding-window-maximum/) | Hard |
