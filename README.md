@@ -285,6 +285,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0189-rotate-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
 | [0223-rectangle-area](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0223-rectangle-area/) | Medium |
+| [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0279-perfect-squares/) | Medium |
@@ -630,6 +631,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0150-evaluate-reverse-polish-notation](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
@@ -657,6 +659,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0060-permutation-sequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0060-permutation-sequence/) | Hard |
 | [0143-reorder-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0206-reverse-linked-list/) | Easy |
+| [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
@@ -873,6 +876,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0211-design-add-and-search-words-data-structure](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0212-word-search-ii/) | Hard |
 | [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
+| [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
