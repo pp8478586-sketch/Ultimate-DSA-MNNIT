@@ -286,6 +286,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0204-count-primes](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0204-count-primes/) | Medium |
 | [0223-rectangle-area](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0223-rectangle-area/) | Medium |
 | [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
+| [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0279-perfect-squares/) | Medium |
@@ -660,6 +661,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0143-reorder-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
+| [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
@@ -1014,6 +1016,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0198-house-robber](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0221-maximal-square/) | Medium |
+| [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0279-perfect-squares/) | Medium |
