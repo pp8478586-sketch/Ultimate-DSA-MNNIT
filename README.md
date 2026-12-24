@@ -291,6 +291,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0279-perfect-squares/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
+| [0319-bulb-switcher](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1922-count-good-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1922-count-good-numbers/) | Medium |
@@ -1411,4 +1412,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
