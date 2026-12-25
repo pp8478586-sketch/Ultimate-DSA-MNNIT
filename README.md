@@ -146,6 +146,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0289-game-of-life](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0289-game-of-life/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -691,6 +692,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0215-kth-largest-element-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 ## Heap (Priority Queue)
@@ -786,6 +788,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0295-find-median-from-data-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0304-range-sum-query-2d-immutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0355-design-twitter](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0355-design-twitter/) | Medium |
 | [0460-lfu-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0460-lfu-cache/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
@@ -1142,11 +1145,13 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0218-the-skyline-problem/) | Hard |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
@@ -1424,4 +1429,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0319-bulb-switcher/) | Medium |
+## Sqrt Decomposition
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 <!---LeetCode Topics End-->
