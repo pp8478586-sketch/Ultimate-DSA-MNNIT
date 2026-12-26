@@ -578,6 +578,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -621,6 +622,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -652,6 +654,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0225-implement-stack-using-queues](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -910,6 +913,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0306-additive-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0306-additive-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0516-longest-palindromic-subsequence/) | Medium |
