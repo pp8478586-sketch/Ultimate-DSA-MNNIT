@@ -148,6 +148,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0304-range-sum-query-2d-immutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0313-super-ugly-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0313-super-ugly-number/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -905,6 +906,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0299-bulls-and-cows](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0299-bulls-and-cows/) | Medium |
 | [0306-additive-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0306-additive-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0516-longest-palindromic-subsequence/) | Medium |
@@ -1141,6 +1143,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0231-power-of-two](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0231-power-of-two/) | Easy |
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
