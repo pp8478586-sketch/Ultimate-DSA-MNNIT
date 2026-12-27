@@ -151,6 +151,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0324-wiggle-sort-ii/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -992,6 +993,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0179-largest-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0179-largest-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0324-wiggle-sort-ii/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0402-remove-k-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0402-remove-k-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -1456,6 +1458,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
