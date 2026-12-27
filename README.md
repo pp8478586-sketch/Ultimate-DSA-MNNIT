@@ -308,6 +308,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -722,6 +723,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -1499,4 +1501,12 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
+## Euler's Totient Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
+## Euler's Theorem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
 <!---LeetCode Topics End-->
