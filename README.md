@@ -302,6 +302,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0313-super-ugly-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0313-super-ugly-number/) | Medium |
 | [0319-bulb-switcher](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0319-bulb-switcher/) | Medium |
+| [0343-integer-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0343-integer-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -1065,6 +1066,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0313-super-ugly-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0313-super-ugly-number/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
 | [0337-house-robber-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0337-house-robber-iii/) | Medium |
+| [0343-integer-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0343-integer-break/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
