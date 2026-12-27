@@ -307,6 +307,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0357-count-numbers-with-unique-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0371-sum-of-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -1172,6 +1173,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0260-single-number-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
+| [0371-sum-of-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
