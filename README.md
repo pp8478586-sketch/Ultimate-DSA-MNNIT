@@ -306,6 +306,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1922-count-good-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1922-count-good-numbers/) | Medium |
+| [3894-traffic-signal-color](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -936,6 +937,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -1137,6 +1139,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
