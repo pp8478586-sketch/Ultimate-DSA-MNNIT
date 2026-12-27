@@ -304,6 +304,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0319-bulb-switcher](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0343-integer-break/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -384,6 +385,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0310-minimum-height-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0310-minimum-height-trees/) | Medium |
 | [0337-house-robber-iii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0337-house-robber-iii/) | Medium |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0547-number-of-provinces/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -428,6 +430,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0310-minimum-height-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0310-minimum-height-trees/) | Medium |
 | [0322-coin-change](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0322-coin-change/) | Medium |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0542-01-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0547-number-of-provinces/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -1455,10 +1458,12 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1480,4 +1485,12 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Bézout's Lemma
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
+## Extended Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0365-water-and-jug-problem/) | Medium |
 <!---LeetCode Topics End-->
