@@ -157,6 +157,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0376-wiggle-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0377-combination-sum-iv](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0377-combination-sum-iv/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -498,6 +499,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0240-search-a-2d-matrix-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0289-game-of-life](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0289-game-of-life/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0542-01-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -742,6 +744,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0355-design-twitter/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0621-task-scheduler](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0621-task-scheduler/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0743-network-delay-time](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0743-network-delay-time/) | Medium |
@@ -782,6 +785,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0324-wiggle-sort-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0455-assign-cookies/) | Easy |
 | [0621-task-scheduler](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0621-task-scheduler/) | Medium |
@@ -979,6 +983,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0275-h-index-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0275-h-index-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0493-reverse-pairs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0493-reverse-pairs/) | Hard |
 | [0540-single-element-in-a-sorted-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
