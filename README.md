@@ -311,6 +311,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0368-largest-divisible-subset](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -1083,6 +1084,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0343-integer-break](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0343-integer-break/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -1377,6 +1379,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0778-swim-in-rising-water/) | Hard |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -1513,4 +1516,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0372-super-pow](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0372-super-pow/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 <!---LeetCode Topics End-->
