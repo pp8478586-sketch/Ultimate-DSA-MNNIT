@@ -2,17 +2,27 @@ class Solution {
 public:
     int kthSmallest(vector<vector<int>>& matrix, int k) {
         int n=matrix.size();
-        using t=tuple<int,int,int>;
-        priority_queue<t,vector<t>,greater<t>>pq;
-       
-        for(int i=0;i<n;i++){
-            pq.push({matrix[i][0],i,0});
+        int low=matrix[0][0];
+        int high=matrix[n-1][n-1];
+        while(low<high){
+            int mid=low+(high-low)/2;
+            int r=n-1, c=0, count=0;
+            while(r>=0&&c<n){
+                if(matrix[r][c]<=mid){
+                    count+=r+1;
+                    c++;
+                }
+                else{
+                    r--;
+                }
+            }
+            if(count<k){
+                low=mid+1;
+            }
+            else {
+                high=mid;
+            }
         }
-        while(--k>0){
-            auto [el,r,c]=pq.top();
-            pq.pop();
-            if(c+1<n)pq.push({matrix[r][c+1],r,c+1});
-        }
-        return get<0>(pq.top());
+        return low;
     }
 };
