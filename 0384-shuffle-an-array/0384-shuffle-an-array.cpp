@@ -1,9 +1,9 @@
 class Solution {
     vector<int>mainArray;
-    vector<int>p;
+    
 public:
     Solution(vector<int>& nums) {
-        p=nums;
+       
         mainArray=nums;
     }
     
