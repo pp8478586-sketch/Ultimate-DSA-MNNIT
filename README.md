@@ -309,6 +309,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0264-ugly-number-ii/) | Medium |
+| [0273-integer-to-english-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0273-integer-to-english-words/) | Hard |
 | [0279-perfect-squares](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0279-perfect-squares/) | Medium |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0313-super-ugly-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0313-super-ugly-number/) | Medium |
@@ -717,6 +718,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0233-number-of-digit-one](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0233-number-of-digit-one/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0273-integer-to-english-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0273-integer-to-english-words/) | Hard |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1922-count-good-numbers/) | Medium |
 ## Floyd's Cycle Finding Algorithm
@@ -947,6 +949,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0214-shortest-palindrome](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0214-shortest-palindrome/) | Hard |
 | [0224-basic-calculator](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0224-basic-calculator/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0273-integer-to-english-words](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0273-integer-to-english-words/) | Hard |
 | [0282-expression-add-operators](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0282-expression-add-operators/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0299-bulls-and-cows](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0299-bulls-and-cows/) | Medium |
