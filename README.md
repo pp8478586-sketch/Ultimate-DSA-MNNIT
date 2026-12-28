@@ -321,6 +321,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0375-guess-number-higher-or-lower-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| [0382-linked-list-random-node](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0382-linked-list-random-node/) | Medium |
 | [0509-fibonacci-number](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -566,6 +567,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0237-delete-node-in-a-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0355-design-twitter](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0355-design-twitter/) | Medium |
+| [0382-linked-list-random-node](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0382-linked-list-random-node/) | Medium |
 | [0460-lfu-cache](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0460-lfu-cache/) | Hard |
 | [0876-middle-of-the-linked-list](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1472-design-browser-history](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1472-design-browser-history/) | Medium |
@@ -1543,4 +1545,9 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| [0382-linked-list-random-node](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0382-linked-list-random-node/) | Medium |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0382-linked-list-random-node/) | Medium |
 <!---LeetCode Topics End-->
