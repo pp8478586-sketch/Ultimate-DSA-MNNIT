@@ -216,6 +216,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [2149-rearrange-array-elements-by-sign](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -540,6 +541,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [1319-number-of-operations-to-make-network-connected](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1137,6 +1139,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [2262-total-appeal-of-a-string](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2484-count-palindromic-subsequences](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/2484-count-palindromic-subsequences/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -1209,6 +1212,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0318-maximum-product-of-word-lengths](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1354,6 +1358,7 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | [0310-minimum-height-trees](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0310-minimum-height-trees/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1557,4 +1562,8 @@ As an Electrical Engineering student, I am bridging the gap between hardware and
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0382-linked-list-random-node](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/0382-linked-list-random-node/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pp8478586-sketch/Ultimate-DSA-MNNIT/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
